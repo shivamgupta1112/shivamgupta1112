@@ -5,7 +5,7 @@
 **Software Developer | MCA Student**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivamgupta11122004/)
-[![email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivamgupta.officialupdates@gmail.com)
+[![email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivamgupta11122004@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=shivamgupta1112&color=blueviolet&style=for-the-badge)](#)
 
 </div>
