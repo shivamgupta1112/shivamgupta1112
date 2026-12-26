@@ -7,6 +7,7 @@
 
 <br><br>
 
+<a href="https://shivamgdev.space"><img src="assets/button-portfolio.svg" height="54" alt="Visit my portfolio, shivamgdev.space"></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/shivamgupta11122004/"><img src="assets/button-linkedin.svg" height="54" alt="Connect on LinkedIn"></a>&nbsp;&nbsp;
 <a href="mailto:shivamgupta11122004@gmail.com"><img src="assets/button-email.svg" height="54" alt="Email me"></a>
 
